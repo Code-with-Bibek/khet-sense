@@ -1,0 +1,389 @@
+date,name,unit,min,avg,max,source
+2026-12-11,Apple(Fuji),KG,300,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Apple(Jumla),KG,250,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Apple(Mustang),KG,200,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Bitter Gourd,KG,90,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Bottle Gourd,KG,70,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Brd Leaf Mustard,KG,50,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Brinjal Long,KG,30,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Brinjal Round,KG,40,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Broccoli,KG,90,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Cabbage(Local),KG,15,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Carrot(Local),KG,80,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Carrot(Terai),KG,60,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Cauli Local,KG,30,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Celery,KG,400,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Cress Leaf,KG,100,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,French Bean(Hybrid),KG,70,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,French Bean(Local),KG,70,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Grapes(Black),KG,500,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Grapes(Green),KG,400,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,King Oyster,KG,300,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Lentinula Edodes,KG,800,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Lime,KG,150,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Mint,KG,600,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Mushroom(Button),KG,360,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Mushroom(Kanya),KG,280,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Mustard Leaf,KG,50,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Onion Dry (Indian),KG,62,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Onion Green,KG,100,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Orange(Nepali),KG,120,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Pomegranate,KG,350,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Potato Red(Indian),KG,35,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Potato Red(Long),KG,45,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Potato Red(Round),KG,45,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Potato White,KG,32,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Raddish Red,KG,20,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Raddish White(Hybrid),KG,20,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Spinach Leaf,KG,100,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Sugarbeet,KG,80,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Sword Bean,KG,70,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Tomato Big(Indian),KG,60,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Tomato Small(Local),KG,15,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Tomato Small(Tunnel),KG,28,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-11,Turnip A,KG,100,,,https://arthakhabar.com/en/2026/12/11/141503/
+2026-12-12,Tomato Big(Indian),KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Tomato Small(Local),KG,15.0,20.0,25.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Tomato Small(Tunnel),KG,28.0,36.5,45.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Tomato Small(Terai),KG,26.0,33.0,40.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Potato Red(Long),KG,45.0,47.5,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Potato Red(Round),KG,45.0,47.5,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Potato Red(Indian),KG,32.0,35.0,38.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Potato White,KG,32.0,34.0,36.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Onion Dry (Indian),KG,58.0,60.0,62.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Carrot(Local),KG,80.0,85.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Carrot(Terai),KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Cabbage(Local),KG,15.0,20.0,25.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Cauli Local,KG,35.0,40.0,45.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Cauli Local(Jyapu),KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Cauli Terai,KG,25.0,30.0,35.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Raddish Red,KG,20.0,25.0,30.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Raddish White(Hybrid),KG,20.0,25.0,30.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Brinjal Long,KG,30.0,35.0,40.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Brinjal Round,KG,40.0,45.0,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Cow pea(Long),KG,90.0,95.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Cowpea(Short),KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Green Peas,KG,100.0,115.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,French Bean(Local),KG,70.0,80.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,French Bean(Hybrid),KG,70.0,80.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,French Bean(Rajma),KG,120.0,125.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Sword Bean,KG,60.0,70.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Bitter Gourd,KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Bottle Gourd,KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Pointed Gourd(Local),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Pointed Gourd(Terai),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Smooth Gourd,KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Pumpkin,KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Squash(Long),KG,30.0,35.0,40.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Squash(Round),KG,30.0,35.0,40.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Okra,KG,100.0,107.5,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Sweet Potato,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Barela,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Arum,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Christophine,KG,15.0,17.5,20.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Brd Leaf Mustard,KG,50.0,65.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Spinach Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Cress Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Mustard Leaf,KG,50.0,65.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Fenugreek Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Onion Green,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Bakula,KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Yam,KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Mushroom(Kanya),KG,280.0,300.0,320.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Mushroom(Button),KG,360.0,380.0,400.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,King Oyster,KG,300.0,310.0,320.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Lentinula Edodes,KG,800.0,900.0,1000.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Broccoli,KG,90.0,100.0,110.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Sugarbeet,KG,80.0,85.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Drumstick,KG,250.0,275.0,300.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Red Cabbbage,KG,150.0,165.0,180.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Lettuce,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Celery,KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Parsley,KG,1800.0,1900.0,2000.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Fennel Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Mint,KG,600.0,650.0,700.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Turnip A,KG,100.0,115.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Tamarind,KG,140.0,160.0,180.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Bamboo Shoot,KG,140.0,150.0,160.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Tofu,KG,140.0,150.0,160.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Gundruk,KG,300.0,325.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Tree Tomato,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Apple(Fuji),KG,300.0,325.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Apple(Jumla),KG,250.0,300.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Apple(Mustang),KG,200.0,225.0,250.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Banana(Nepali),PER DOZEN,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Banana(Malbhog),DOZ,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Lime,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Pomegranate,KG,350.0,375.0,400.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Grapes(Green),KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Grapes(Black),KG,500.0,550.0,600.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Orange(Nepali),KG,120.0,125.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Orange(Indian),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Water Melon(Green),KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Sweet Orange,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Mandarin,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Pineapple,1 PC,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Cucumber(Local),KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Cucumber(Hybrid),KG,40.0,45.0,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Cucumber(LocalCross),KG,80.0,85.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Lemon,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Pear(Chinese),KG,250.0,275.0,300.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Papaya(Nepali),KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Papaya(Indian),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Guava,KG,200.0,225.0,250.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Mombin,KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Strawberry,KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Kiwi,KG,250.0,300.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Sarifa,KG,200.0,225.0,250.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Avocado,KG,250.0,300.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Amla,KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Coconut(Tender),KG,60.0,70.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Coconut(Green),KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Dragon Fruit(Nepali),KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Ginger,KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Chilli Dry,KG,500.0,525.0,550.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Chilli Green(Long),KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Chilli Green(Bullet),KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Chilli Green(Machhe),KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Chilli Green(Akbare),KG,300.0,350.0,400.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Capsicum,KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Garlic Green,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Coriander Green,KG,50.0,65.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Garlic Dry Chinese,KG,240.0,250.0,260.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Garlic Dry Nepali,KG,240.0,250.0,260.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Clive Dry,KG,180.0,190.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Clive Green,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Fish Dry,KG,800.0,900.0,1000.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Fish Fresh(Rahu),KG,340.0,355.0,370.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Fish Fresh(Bachuwa),KG,280.0,305.0,330.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-12,Fish Fresh(Chhadi),KG,300.0,325.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Tomato Big(Indian),KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Tomato Small(Local),KG,15.0,20.0,25.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Tomato Small(Tunnel),KG,28.0,36.5,45.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Tomato Small(Terai),KG,26.0,33.0,40.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Potato Red(Long),KG,45.0,47.5,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Potato Red(Round),KG,45.0,47.5,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Potato Red(Indian),KG,32.0,35.0,38.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Potato White,KG,32.0,34.0,36.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Onion Dry (Indian),KG,58.0,60.0,62.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Carrot(Local),KG,80.0,85.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Carrot(Terai),KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Cabbage(Local),KG,15.0,20.0,25.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Cauli Local,KG,35.0,40.0,45.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Cauli Local(Jyapu),KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Cauli Terai,KG,25.0,30.0,35.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Raddish Red,KG,20.0,25.0,30.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Raddish White(Hybrid),KG,20.0,25.0,30.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Brinjal Long,KG,30.0,35.0,40.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Brinjal Round,KG,40.0,45.0,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Cow pea(Long),KG,90.0,95.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Cowpea(Short),KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Green Peas,KG,100.0,115.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,French Bean(Local),KG,70.0,80.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,French Bean(Hybrid),KG,70.0,80.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,French Bean(Rajma),KG,120.0,125.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Sword Bean,KG,60.0,70.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Bitter Gourd,KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Bottle Gourd,KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Pointed Gourd(Local),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Pointed Gourd(Terai),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Smooth Gourd,KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Pumpkin,KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Squash(Long),KG,30.0,35.0,40.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Squash(Round),KG,30.0,35.0,40.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Okra,KG,100.0,107.5,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Sweet Potato,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Barela,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Arum,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Christophine,KG,15.0,17.5,20.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Brd Leaf Mustard,KG,50.0,65.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Spinach Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Cress Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Mustard Leaf,KG,50.0,65.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Fenugreek Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Onion Green,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Bakula,KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Yam,KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Mushroom(Kanya),KG,280.0,300.0,320.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Mushroom(Button),KG,360.0,380.0,400.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,King Oyster,KG,300.0,310.0,320.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Lentinula Edodes,KG,800.0,900.0,1000.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Broccoli,KG,90.0,100.0,110.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Sugarbeet,KG,80.0,85.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Drumstick,KG,250.0,275.0,300.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Red Cabbbage,KG,150.0,165.0,180.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Lettuce,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Celery,KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Parsley,KG,1800.0,1900.0,2000.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Fennel Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Mint,KG,600.0,650.0,700.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Turnip A,KG,100.0,115.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Tamarind,KG,140.0,160.0,180.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Bamboo Shoot,KG,140.0,150.0,160.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Tofu,KG,140.0,150.0,160.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Gundruk,KG,300.0,325.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Tree Tomato,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Apple(Fuji),KG,300.0,325.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Apple(Jumla),KG,250.0,300.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Apple(Mustang),KG,200.0,225.0,250.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Banana(Nepali),PER DOZEN,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Banana(Malbhog),DOZ,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Lime,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Pomegranate,KG,350.0,375.0,400.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Grapes(Green),KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Grapes(Black),KG,500.0,550.0,600.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Orange(Nepali),KG,120.0,125.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Orange(Indian),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Water Melon(Green),KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Sweet Orange,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Mandarin,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Pineapple,1 PC,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Cucumber(Local),KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Cucumber(Hybrid),KG,40.0,45.0,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Cucumber(LocalCross),KG,80.0,85.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Lemon,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Pear(Chinese),KG,250.0,275.0,300.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Papaya(Nepali),KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Papaya(Indian),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Guava,KG,200.0,225.0,250.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Mombin,KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Strawberry,KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Kiwi,KG,250.0,300.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Sarifa,KG,200.0,225.0,250.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Avocado,KG,250.0,300.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Amla,KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Coconut(Tender),KG,60.0,70.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Coconut(Green),KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Dragon Fruit(Nepali),KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Ginger,KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Chilli Dry,KG,500.0,525.0,550.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Chilli Green(Long),KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Chilli Green(Bullet),KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Chilli Green(Machhe),KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Chilli Green(Akbare),KG,300.0,350.0,400.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Capsicum,KG,80.0,90.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Garlic Green,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Coriander Green,KG,50.0,65.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Garlic Dry Chinese,KG,240.0,250.0,260.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Garlic Dry Nepali,KG,240.0,250.0,260.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Clive Dry,KG,180.0,190.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Clive Green,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Fish Dry,KG,800.0,900.0,1000.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Fish Fresh(Rahu),KG,340.0,355.0,370.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Fish Fresh(Bachuwa),KG,280.0,305.0,330.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-13,Fish Fresh(Chhadi),KG,300.0,325.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Tomato Big(Indian),KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Tomato Small(Local),KG,15.0,19.17,25.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Tomato Small(Tunnel),KG,30.0,36.25,45.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Tomato Small(Terai),KG,25.0,30.0,35.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Potato Red(Long),KG,40.0,42.5,45.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Potato Red(Round),KG,40.0,42.5,45.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Potato Red(Indian),KG,30.0,32.6,36.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Potato White,KG,30.0,33.33,36.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Onion Dry (Indian),KG,58.0,59.33,62.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Carrot(Local),KG,80.0,85.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Carrot(Terai),KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Cabbage(Local),KG,15.0,20.0,25.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Cauli Local,KG,45.0,50.0,55.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Cauli Local(Jyapu),KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Cauli Terai,KG,40.0,42.5,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Raddish Red,KG,20.0,24.17,30.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Raddish White(Hybrid),KG,15.0,20.83,30.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Brinjal Long,KG,40.0,45.0,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Brinjal Round,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Cow pea(Long),KG,90.0,95.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Cowpea(Short),KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Green Peas,KG,120.0,150.0,250.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,French Bean(Local),KG,70.0,80.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,French Bean(Hybrid),KG,70.0,81.67,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,French Bean(Rajma),KG,120.0,125.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Sword Bean,KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Bitter Gourd,KG,90.0,95.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Bottle Gourd,KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Pointed Gourd(Local),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Pointed Gourd(Terai),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Smooth Gourd,KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Pumpkin,KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Squash(Long),KG,30.0,35.0,40.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Squash(Round),KG,30.0,35.0,40.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Okra,KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Sweet Potato,KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Barela,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Arum,KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Christophine,KG,15.0,17.5,20.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Brd Leaf Mustard,KG,50.0,65.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Spinach Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Cress Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Mustard Leaf,KG,50.0,65.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Fenugreek Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Onion Green,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Bakula,KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Yam,KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Mushroom(Kanya),KG,250.0,271.67,300.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Mushroom(Button),KG,360.0,380.0,400.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,King Oyster,KG,300.0,310.0,320.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Lentinula Edodes,KG,800.0,900.0,1000.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Broccoli,KG,90.0,97.0,110.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Sugarbeet,KG,80.0,85.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Drumstick,KG,250.0,275.0,300.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Red Cabbbage,KG,150.0,165.0,180.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Lettuce,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Celery,KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Parsley,KG,1800.0,1900.0,2000.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Fennel Leaf,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Mint,KG,600.0,650.0,700.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Turnip A,KG,100.0,115.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Tamarind,KG,160.0,170.0,180.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Bamboo Shoot,KG,140.0,150.0,160.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Tofu,KG,140.0,150.0,160.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Gundruk,KG,300.0,325.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Tree Tomato,KG,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Apple(Fuji),KG,300.0,325.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Apple(Jumla),KG,250.0,300.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Apple(Mustang),KG,200.0,225.0,250.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Banana(Nepali),PER DOZEN,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Banana(Malbhog),DOZ,100.0,125.0,150.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Lime,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Pomegranate,KG,350.0,375.0,400.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Grapes(Green),KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Grapes(Black),KG,500.0,550.0,600.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Orange(Nepali),KG,120.0,125.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Orange(Indian),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Water Melon(Green),KG,60.0,65.0,70.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Sweet Orange,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Mandarin,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Pineapple,1 PC,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Cucumber(Local),KG,120.0,125.0,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Cucumber(Hybrid),KG,40.0,44.29,50.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Cucumber(LocalCross),KG,100.0,121.43,130.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Lemon,KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Pear(Chinese),KG,250.0,275.0,300.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Papaya(Nepali),KG,50.0,55.0,60.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Papaya(Indian),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Guava,KG,200.0,225.0,250.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Mombin,KG,90.0,95.0,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Strawberry,KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Kiwi,KG,250.0,300.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Sarifa,KG,200.0,225.0,250.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Avocado,KG,250.0,300.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Amla,KG,70.0,75.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Coconut(Tender),KG,60.0,70.0,80.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Coconut(Green),KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Dragon Fruit(Nepali),KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Ginger,KG,80.0,91.67,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Chilli Dry,KG,500.0,531.67,550.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Chilli Green(Long),KG,60.0,76.25,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Chilli Green(Bullet),KG,80.0,85.0,90.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Chilli Green(Machhe),KG,100.0,110.0,120.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Chilli Green(Akbare),KG,400.0,450.0,500.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Capsicum,KG,80.0,91.67,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Garlic Green,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Coriander Green,KG,50.0,77.5,100.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Garlic Dry Chinese,KG,240.0,248.33,260.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Garlic Dry Nepali,KG,240.0,248.33,260.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Clive Dry,KG,180.0,190.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Clive Green,KG,150.0,175.0,200.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Fish Dry,KG,800.0,900.0,1000.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Fish Fresh(Rahu),KG,340.0,355.0,370.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Fish Fresh(Bachuwa),KG,280.0,305.0,330.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal
+2026-12-14,Fish Fresh(Chhadi),KG,300.0,325.0,350.0,https://www.arthakendra.com/vegetable-price-kalimati-nepal

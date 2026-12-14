@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ne"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KhetSense — खेतसेन्स | आज बेच्ने कि पर्खने?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#f7f5ee;color:#1d2a1d}
+.wrap{max-width:640px;margin:auto;padding:16px}
+h1{font-size:28px;margin:8px 0 2px}.sub{color:#4a5a4a;margin:0 0 12px}
+.card{background:#fff;border:1px solid #ddd6c4;border-radius:14px;padding:16px;margin:12px 0}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,select{width:100%;padding:12px;font-size:17px;border:1px solid #b9b29a;border-radius:10px;background:#fff}
+button{width:100%;padding:14px;font-size:18px;font-weight:700;border:0;border-radius:10px;background:#2e7d32;color:#fff;margin-top:16px}
+.verdict{font-size:34px;font-weight:800;text-align:center;padding:14px;border-radius:12px}
+.SELL{background:#fde8e0;color:#9c3d00}.WAIT{background:#e2f2e4;color:#1b5e20}.HOLD{background:#fff4d6;color:#7a5b00}
+.big{font-size:20px;text-align:center}.muted{color:#5a6a5a;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:7px 4px;border-bottom:1px solid #eee5d0;text-align:left}
+.lang{float:right}.lang button{width:auto;padding:6px 12px;font-size:14px;margin:0;background:#e8e2cf;color:#1d2a1d}
+</style></head><body><div class="wrap">
+<div class="lang"><button onclick="setLang(lang=='ne'?'en':'ne')" id="langBtn">English</button></div>
+<h1>🌾 KhetSense</h1>
+<p class="sub" id="tagline">आज बेच्ने कि पर्खने? कालीमाटीको आजको मूल्य हेरेर सुझाव।</p>
+<p class="muted" id="src"></p>
+
+<div class="card">
+<label id="lCrop">बाली छान्नुहोस्</label>
+<input id="search" placeholder="🔍 आलु / potato…" oninput="filterCrops()">
+<select id="crop" size="6"></select>
+<label id="lLocal">तपाईंको ठाउँमा पाइने मूल्य (रु/केजी, थाहा भए)</label>
+<input id="local" type="number" inputmode="decimal" placeholder="40">
+<label id="lQty">कति बेच्ने? (केजी)</label>
+<input id="qty" type="number" inputmode="decimal" placeholder="200">
+<label id="lKm">कालीमाटीसम्म कति किलोमिटर?</label>
+<input id="km" type="number" inputmode="decimal" placeholder="30">
+<button onclick="advise()" id="go">सुझाव हेर्नुहोस्</button>
+</div>
+
+<div class="card" id="result" style="display:none"></div>
+
+<div class="card"><h3 id="lList">आजको कालीमाटी मूल्य</h3>
+<table><thead><tr><th id="thCrop">बाली</th><th>Min</th><th>Avg</th><th>Max</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+
+<p class="muted" id="limits"></p>
+</div>
+<script>
+let lang='ne', items=[];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T={ne:{tag:'आज बेच्ने कि पर्खने? कालीमाटीको आजको मूल्य हेरेर सुझाव।',crop:'बाली छान्नुहोस्',
+local:'तपाईंको ठाउँमा पाइने मूल्य (रु/केजी, थाहा भए)',qty:'कति बेच्ने? (केजी)',km:'कालीमाटीसम्म कति किलोमिटर?',
+go:'सुझाव हेर्नुहोस्',list:'आजको कालीमाटी मूल्य',th:'बाली',
+limits:'यो सुझाव मात्र हो। मौसम, स्थानीय माग र बालीको गुणस्तर यसले जान्दैन। कृषि प्राविधिकको सल्लाह पनि लिनुहोस्।',
+verdict:{SELL:'अहिले बेच्नुहोस्',WAIT:'केही दिन पर्खनुहोस्',HOLD:'जहाँ सजिलो, त्यहीँ बेच्नुहोस्'}},
+en:{tag:'Sell today, or wait? Advice from today\u2019s Kalimati prices.',crop:'Choose your crop',
+local:'Price you get locally (Rs/kg, if known)',qty:'How much to sell? (kg)',km:'Distance to Kalimati (km)',
+go:'Get advice',list:'Today\u2019s Kalimati prices',th:'Crop',
+limits:'This is a suggestion only. It cannot know weather, local demand, or crop quality. Ask your agriculture technician too.',
+verdict:{SELL:'SELL NOW',WAIT:'WAIT A FEW DAYS',HOLD:'SELL WHERE EASIEST'}}};
+function setLang(l){lang=l;const t=T[l];
+document.getElementById('langBtn').textContent=l=='ne'?'English':'नेपाली';
+tagline.textContent=t.tag;lCrop.textContent=t.crop;lLocal.textContent=t.local;
+lQty.textContent=t.qty;lKm.textContent=t.km;go.textContent=t.go;lList.textContent=t.list;
+thCrop.textContent=t.th;limits.textContent=t.limits;}
+function filterCrops(){const q=search.value.toLowerCase();
+crop.innerHTML=items.filter(i=>i.name.toLowerCase().includes(q))
+.map(i=>`<option value="${esc(i.name)}">${esc(i.name)} — रु ${i.avg}/${i.unit}</option>`).join('');
+if(crop.options.length)crop.selectedIndex=0;}
+fetch('/api/prices').then(r=>r.json()).then(d=>{items=d.items;
+src.textContent=`📅 ${d.date} · ${d.source_name} · ${items.length} items`;
+filterCrops();
+rows.innerHTML=items.map(i=>`<tr><td>${esc(i.name)}</td><td>${i.min}</td><td><b>${i.avg}</b></td><td>${i.max}</td></tr>`).join('');});
+function advise(){if(!crop.value)return;
+const p=new URLSearchParams({name:crop.value});
+if(local.value&&qty.value&&km.value){p.set('local',local.value);p.set('qty',qty.value);p.set('km',km.value);}
+fetch('/api/advise?'+p).then(r=>r.json()).then(a=>{
+let h=`<div class="verdict ${a.verdict}">${T[lang].verdict[a.verdict]}</div>
+<p class="big">${esc(lang=='ne'?a.name_ne:a.name)}: <b>रु ${a.today_avg}/${a.unit}</b> (रु ${a.min}–${a.max})</p>
+<p>${lang=='ne'?a.reason_ne:a.reason_en}</p>`;
+if(a.transport){const t=a.transport;
+h+=`<p>${lang=='ne'?'ढुवानी खर्च':'Transport cost'}: रु ${t.trip_cost} (रु ${t.cost_per_kg}/kg)<br>
+${lang=='ne'?'कालीमाटी जाँदा फाइदा/घाटा':'Gain/loss from going to Kalimati'}:
+<b style="color:${t.worth_it?'#1b5e20':'#9c3d00'}">रु ${t.gain_total}</b>
+(${t.worth_it?(lang=='ne'?'जानु फाइदाजनक छ':'worth the trip'):(lang=='ne'?'नजानु नै ठीक':'not worth the trip')})</p>`;}
+result.innerHTML=h;result.style.display='block';
+result.scrollIntoView({behavior:'smooth'});});}
+setLang('ne');
+</script></body></html>

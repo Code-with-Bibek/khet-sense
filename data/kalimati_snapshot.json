@@ -1,0 +1,812 @@
+{
+ "date": "2026-12-14",
+ "source": "https://www.arthakendra.com/vegetable-price-kalimati-nepal",
+ "source_name": "Kalimati daily wholesale list via Artha Kendra",
+ "items": [
+  {
+   "name": "Tomato Big(Indian)",
+   "unit": "KG",
+   "min": 60.0,
+   "avg": 65.0,
+   "max": 70.0
+  },
+  {
+   "name": "Tomato Small(Local)",
+   "unit": "KG",
+   "min": 15.0,
+   "avg": 19.17,
+   "max": 25.0
+  },
+  {
+   "name": "Tomato Small(Tunnel)",
+   "unit": "KG",
+   "min": 30.0,
+   "avg": 36.25,
+   "max": 45.0
+  },
+  {
+   "name": "Tomato Small(Terai)",
+   "unit": "KG",
+   "min": 25.0,
+   "avg": 30.0,
+   "max": 35.0
+  },
+  {
+   "name": "Potato Red(Long)",
+   "unit": "KG",
+   "min": 40.0,
+   "avg": 42.5,
+   "max": 45.0
+  },
+  {
+   "name": "Potato Red(Round)",
+   "unit": "KG",
+   "min": 40.0,
+   "avg": 42.5,
+   "max": 45.0
+  },
+  {
+   "name": "Potato Red(Indian)",
+   "unit": "KG",
+   "min": 30.0,
+   "avg": 32.6,
+   "max": 36.0
+  },
+  {
+   "name": "Potato White",
+   "unit": "KG",
+   "min": 30.0,
+   "avg": 33.33,
+   "max": 36.0
+  },
+  {
+   "name": "Onion Dry (Indian)",
+   "unit": "KG",
+   "min": 58.0,
+   "avg": 59.33,
+   "max": 62.0
+  },
+  {
+   "name": "Carrot(Local)",
+   "unit": "KG",
+   "min": 80.0,
+   "avg": 85.0,
+   "max": 90.0
+  },
+  {
+   "name": "Carrot(Terai)",
+   "unit": "KG",
+   "min": 60.0,
+   "avg": 65.0,
+   "max": 70.0
+  },
+  {
+   "name": "Cabbage(Local)",
+   "unit": "KG",
+   "min": 15.0,
+   "avg": 20.0,
+   "max": 25.0
+  },
+  {
+   "name": "Cauli Local",
+   "unit": "KG",
+   "min": 45.0,
+   "avg": 50.0,
+   "max": 55.0
+  },
+  {
+   "name": "Cauli Local(Jyapu)",
+   "unit": "KG",
+   "min": 50.0,
+   "avg": 55.0,
+   "max": 60.0
+  },
+  {
+   "name": "Cauli Terai",
+   "unit": "KG",
+   "min": 40.0,
+   "avg": 42.5,
+   "max": 50.0
+  },
+  {
+   "name": "Raddish Red",
+   "unit": "KG",
+   "min": 20.0,
+   "avg": 24.17,
+   "max": 30.0
+  },
+  {
+   "name": "Raddish White(Hybrid)",
+   "unit": "KG",
+   "min": 15.0,
+   "avg": 20.83,
+   "max": 30.0
+  },
+  {
+   "name": "Brinjal Long",
+   "unit": "KG",
+   "min": 40.0,
+   "avg": 45.0,
+   "max": 50.0
+  },
+  {
+   "name": "Brinjal Round",
+   "unit": "KG",
+   "min": 50.0,
+   "avg": 55.0,
+   "max": 60.0
+  },
+  {
+   "name": "Cow pea(Long)",
+   "unit": "KG",
+   "min": 90.0,
+   "avg": 95.0,
+   "max": 100.0
+  },
+  {
+   "name": "Cowpea(Short)",
+   "unit": "KG",
+   "min": 70.0,
+   "avg": 75.0,
+   "max": 80.0
+  },
+  {
+   "name": "Green Peas",
+   "unit": "KG",
+   "min": 120.0,
+   "avg": 150.0,
+   "max": 250.0
+  },
+  {
+   "name": "French Bean(Local)",
+   "unit": "KG",
+   "min": 70.0,
+   "avg": 80.0,
+   "max": 90.0
+  },
+  {
+   "name": "French Bean(Hybrid)",
+   "unit": "KG",
+   "min": 70.0,
+   "avg": 81.67,
+   "max": 90.0
+  },
+  {
+   "name": "French Bean(Rajma)",
+   "unit": "KG",
+   "min": 120.0,
+   "avg": 125.0,
+   "max": 130.0
+  },
+  {
+   "name": "Sword Bean",
+   "unit": "KG",
+   "min": 60.0,
+   "avg": 65.0,
+   "max": 70.0
+  },
+  {
+   "name": "Bitter Gourd",
+   "unit": "KG",
+   "min": 90.0,
+   "avg": 95.0,
+   "max": 100.0
+  },
+  {
+   "name": "Bottle Gourd",
+   "unit": "KG",
+   "min": 70.0,
+   "avg": 75.0,
+   "max": 80.0
+  },
+  {
+   "name": "Pointed Gourd(Local)",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 110.0,
+   "max": 120.0
+  },
+  {
+   "name": "Pointed Gourd(Terai)",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 110.0,
+   "max": 120.0
+  },
+  {
+   "name": "Smooth Gourd",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 110.0,
+   "max": 120.0
+  },
+  {
+   "name": "Pumpkin",
+   "unit": "KG",
+   "min": 60.0,
+   "avg": 65.0,
+   "max": 70.0
+  },
+  {
+   "name": "Squash(Long)",
+   "unit": "KG",
+   "min": 30.0,
+   "avg": 35.0,
+   "max": 40.0
+  },
+  {
+   "name": "Squash(Round)",
+   "unit": "KG",
+   "min": 30.0,
+   "avg": 35.0,
+   "max": 40.0
+  },
+  {
+   "name": "Okra",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 110.0,
+   "max": 120.0
+  },
+  {
+   "name": "Sweet Potato",
+   "unit": "KG",
+   "min": 60.0,
+   "avg": 65.0,
+   "max": 70.0
+  },
+  {
+   "name": "Barela",
+   "unit": "KG",
+   "min": 50.0,
+   "avg": 55.0,
+   "max": 60.0
+  },
+  {
+   "name": "Arum",
+   "unit": "KG",
+   "min": 60.0,
+   "avg": 65.0,
+   "max": 70.0
+  },
+  {
+   "name": "Christophine",
+   "unit": "KG",
+   "min": 15.0,
+   "avg": 17.5,
+   "max": 20.0
+  },
+  {
+   "name": "Brd Leaf Mustard",
+   "unit": "KG",
+   "min": 50.0,
+   "avg": 65.0,
+   "max": 80.0
+  },
+  {
+   "name": "Spinach Leaf",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 125.0,
+   "max": 150.0
+  },
+  {
+   "name": "Cress Leaf",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 125.0,
+   "max": 150.0
+  },
+  {
+   "name": "Mustard Leaf",
+   "unit": "KG",
+   "min": 50.0,
+   "avg": 65.0,
+   "max": 80.0
+  },
+  {
+   "name": "Fenugreek Leaf",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 125.0,
+   "max": 150.0
+  },
+  {
+   "name": "Onion Green",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 125.0,
+   "max": 150.0
+  },
+  {
+   "name": "Bakula",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 110.0,
+   "max": 120.0
+  },
+  {
+   "name": "Yam",
+   "unit": "KG",
+   "min": 70.0,
+   "avg": 75.0,
+   "max": 80.0
+  },
+  {
+   "name": "Mushroom(Kanya)",
+   "unit": "KG",
+   "min": 250.0,
+   "avg": 271.67,
+   "max": 300.0
+  },
+  {
+   "name": "Mushroom(Button)",
+   "unit": "KG",
+   "min": 360.0,
+   "avg": 380.0,
+   "max": 400.0
+  },
+  {
+   "name": "King Oyster",
+   "unit": "KG",
+   "min": 300.0,
+   "avg": 310.0,
+   "max": 320.0
+  },
+  {
+   "name": "Lentinula Edodes",
+   "unit": "KG",
+   "min": 800.0,
+   "avg": 900.0,
+   "max": 1000.0
+  },
+  {
+   "name": "Broccoli",
+   "unit": "KG",
+   "min": 90.0,
+   "avg": 97.0,
+   "max": 110.0
+  },
+  {
+   "name": "Sugarbeet",
+   "unit": "KG",
+   "min": 80.0,
+   "avg": 85.0,
+   "max": 90.0
+  },
+  {
+   "name": "Drumstick",
+   "unit": "KG",
+   "min": 250.0,
+   "avg": 275.0,
+   "max": 300.0
+  },
+  {
+   "name": "Red Cabbbage",
+   "unit": "KG",
+   "min": 150.0,
+   "avg": 165.0,
+   "max": 180.0
+  },
+  {
+   "name": "Lettuce",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 125.0,
+   "max": 150.0
+  },
+  {
+   "name": "Celery",
+   "unit": "KG",
+   "min": 400.0,
+   "avg": 450.0,
+   "max": 500.0
+  },
+  {
+   "name": "Parsley",
+   "unit": "KG",
+   "min": 1800.0,
+   "avg": 1900.0,
+   "max": 2000.0
+  },
+  {
+   "name": "Fennel Leaf",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 125.0,
+   "max": 150.0
+  },
+  {
+   "name": "Mint",
+   "unit": "KG",
+   "min": 600.0,
+   "avg": 650.0,
+   "max": 700.0
+  },
+  {
+   "name": "Turnip A",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 115.0,
+   "max": 130.0
+  },
+  {
+   "name": "Tamarind",
+   "unit": "KG",
+   "min": 160.0,
+   "avg": 170.0,
+   "max": 180.0
+  },
+  {
+   "name": "Bamboo Shoot",
+   "unit": "KG",
+   "min": 140.0,
+   "avg": 150.0,
+   "max": 160.0
+  },
+  {
+   "name": "Tofu",
+   "unit": "KG",
+   "min": 140.0,
+   "avg": 150.0,
+   "max": 160.0
+  },
+  {
+   "name": "Gundruk",
+   "unit": "KG",
+   "min": 300.0,
+   "avg": 325.0,
+   "max": 350.0
+  },
+  {
+   "name": "Tree Tomato",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 125.0,
+   "max": 150.0
+  },
+  {
+   "name": "Apple(Fuji)",
+   "unit": "KG",
+   "min": 300.0,
+   "avg": 325.0,
+   "max": 350.0
+  },
+  {
+   "name": "Apple(Jumla)",
+   "unit": "KG",
+   "min": 250.0,
+   "avg": 300.0,
+   "max": 350.0
+  },
+  {
+   "name": "Apple(Mustang)",
+   "unit": "KG",
+   "min": 200.0,
+   "avg": 225.0,
+   "max": 250.0
+  },
+  {
+   "name": "Banana(Nepali)",
+   "unit": "PER DOZEN",
+   "min": 100.0,
+   "avg": 125.0,
+   "max": 150.0
+  },
+  {
+   "name": "Banana(Malbhog)",
+   "unit": "DOZ",
+   "min": 100.0,
+   "avg": 125.0,
+   "max": 150.0
+  },
+  {
+   "name": "Lime",
+   "unit": "KG",
+   "min": 150.0,
+   "avg": 175.0,
+   "max": 200.0
+  },
+  {
+   "name": "Pomegranate",
+   "unit": "KG",
+   "min": 350.0,
+   "avg": 375.0,
+   "max": 400.0
+  },
+  {
+   "name": "Grapes(Green)",
+   "unit": "KG",
+   "min": 400.0,
+   "avg": 450.0,
+   "max": 500.0
+  },
+  {
+   "name": "Grapes(Black)",
+   "unit": "KG",
+   "min": 500.0,
+   "avg": 550.0,
+   "max": 600.0
+  },
+  {
+   "name": "Orange(Nepali)",
+   "unit": "KG",
+   "min": 120.0,
+   "avg": 125.0,
+   "max": 130.0
+  },
+  {
+   "name": "Orange(Indian)",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 110.0,
+   "max": 120.0
+  },
+  {
+   "name": "Water Melon(Green)",
+   "unit": "KG",
+   "min": 60.0,
+   "avg": 65.0,
+   "max": 70.0
+  },
+  {
+   "name": "Sweet Orange",
+   "unit": "KG",
+   "min": 150.0,
+   "avg": 175.0,
+   "max": 200.0
+  },
+  {
+   "name": "Mandarin",
+   "unit": "KG",
+   "min": 150.0,
+   "avg": 175.0,
+   "max": 200.0
+  },
+  {
+   "name": "Pineapple",
+   "unit": "1 PC",
+   "min": 150.0,
+   "avg": 175.0,
+   "max": 200.0
+  },
+  {
+   "name": "Cucumber(Local)",
+   "unit": "KG",
+   "min": 120.0,
+   "avg": 125.0,
+   "max": 130.0
+  },
+  {
+   "name": "Cucumber(Hybrid)",
+   "unit": "KG",
+   "min": 40.0,
+   "avg": 44.29,
+   "max": 50.0
+  },
+  {
+   "name": "Cucumber(LocalCross)",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 121.43,
+   "max": 130.0
+  },
+  {
+   "name": "Lemon",
+   "unit": "KG",
+   "min": 50.0,
+   "avg": 55.0,
+   "max": 60.0
+  },
+  {
+   "name": "Pear(Chinese)",
+   "unit": "KG",
+   "min": 250.0,
+   "avg": 275.0,
+   "max": 300.0
+  },
+  {
+   "name": "Papaya(Nepali)",
+   "unit": "KG",
+   "min": 50.0,
+   "avg": 55.0,
+   "max": 60.0
+  },
+  {
+   "name": "Papaya(Indian)",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 110.0,
+   "max": 120.0
+  },
+  {
+   "name": "Guava",
+   "unit": "KG",
+   "min": 200.0,
+   "avg": 225.0,
+   "max": 250.0
+  },
+  {
+   "name": "Mombin",
+   "unit": "KG",
+   "min": 90.0,
+   "avg": 95.0,
+   "max": 100.0
+  },
+  {
+   "name": "Strawberry",
+   "unit": "KG",
+   "min": 400.0,
+   "avg": 450.0,
+   "max": 500.0
+  },
+  {
+   "name": "Kiwi",
+   "unit": "KG",
+   "min": 250.0,
+   "avg": 300.0,
+   "max": 350.0
+  },
+  {
+   "name": "Sarifa",
+   "unit": "KG",
+   "min": 200.0,
+   "avg": 225.0,
+   "max": 250.0
+  },
+  {
+   "name": "Avocado",
+   "unit": "KG",
+   "min": 250.0,
+   "avg": 300.0,
+   "max": 350.0
+  },
+  {
+   "name": "Amla",
+   "unit": "KG",
+   "min": 70.0,
+   "avg": 75.0,
+   "max": 80.0
+  },
+  {
+   "name": "Coconut(Tender)",
+   "unit": "KG",
+   "min": 60.0,
+   "avg": 70.0,
+   "max": 80.0
+  },
+  {
+   "name": "Coconut(Green)",
+   "unit": "KG",
+   "min": 150.0,
+   "avg": 175.0,
+   "max": 200.0
+  },
+  {
+   "name": "Dragon Fruit(Nepali)",
+   "unit": "KG",
+   "min": 400.0,
+   "avg": 450.0,
+   "max": 500.0
+  },
+  {
+   "name": "Ginger",
+   "unit": "KG",
+   "min": 80.0,
+   "avg": 91.67,
+   "max": 100.0
+  },
+  {
+   "name": "Chilli Dry",
+   "unit": "KG",
+   "min": 500.0,
+   "avg": 531.67,
+   "max": 550.0
+  },
+  {
+   "name": "Chilli Green(Long)",
+   "unit": "KG",
+   "min": 60.0,
+   "avg": 76.25,
+   "max": 120.0
+  },
+  {
+   "name": "Chilli Green(Bullet)",
+   "unit": "KG",
+   "min": 80.0,
+   "avg": 85.0,
+   "max": 90.0
+  },
+  {
+   "name": "Chilli Green(Machhe)",
+   "unit": "KG",
+   "min": 100.0,
+   "avg": 110.0,
+   "max": 120.0
+  },
+  {
+   "name": "Chilli Green(Akbare)",
+   "unit": "KG",
+   "min": 400.0,
+   "avg": 450.0,
+   "max": 500.0
+  },
+  {
+   "name": "Capsicum",
+   "unit": "KG",
+   "min": 80.0,
+   "avg": 91.67,
+   "max": 100.0
+  },
+  {
+   "name": "Garlic Green",
+   "unit": "KG",
+   "min": 150.0,
+   "avg": 175.0,
+   "max": 200.0
+  },
+  {
+   "name": "Coriander Green",
+   "unit": "KG",
+   "min": 50.0,
+   "avg": 77.5,
+   "max": 100.0
+  },
+  {
+   "name": "Garlic Dry Chinese",
+   "unit": "KG",
+   "min": 240.0,
+   "avg": 248.33,
+   "max": 260.0
+  },
+  {
+   "name": "Garlic Dry Nepali",
+   "unit": "KG",
+   "min": 240.0,
+   "avg": 248.33,
+   "max": 260.0
+  },
+  {
+   "name": "Clive Dry",
+   "unit": "KG",
+   "min": 180.0,
+   "avg": 190.0,
+   "max": 200.0
+  },
+  {
+   "name": "Clive Green",
+   "unit": "KG",
+   "min": 150.0,
+   "avg": 175.0,
+   "max": 200.0
+  },
+  {
+   "name": "Fish Dry",
+   "unit": "KG",
+   "min": 800.0,
+   "avg": 900.0,
+   "max": 1000.0
+  },
+  {
+   "name": "Fish Fresh(Rahu)",
+   "unit": "KG",
+   "min": 340.0,
+   "avg": 355.0,
+   "max": 370.0
+  },
+  {
+   "name": "Fish Fresh(Bachuwa)",
+   "unit": "KG",
+   "min": 280.0,
+   "avg": 305.0,
+   "max": 330.0
+  },
+  {
+   "name": "Fish Fresh(Chhadi)",
+   "unit": "KG",
+   "min": 300.0,
+   "avg": 325.0,
+   "max": 350.0
+  }
+ ]
+}

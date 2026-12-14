@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Internal working docs, not part of the public repo
+DEMO.md
+INTERVIEW_PLAN.md
+PUBLISH_READY.md
